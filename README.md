@@ -94,9 +94,9 @@ lib/
 | :---: | :---: |
 | ![Library](screenshots/JammingAI.jpeg) | ![Library](screenshots/JammingAI2.jpeg) |
 
-| Halaman About |
-| :---: |
-| ![About](screenshots/About.jpeg) |
+| Halaman About | Detail Diagram |
+| :---: | :---: |
+| ![About](screenshots/About.jpeg) | ![Diagram](screenshots/Diagram.jpeg) |
 
 ---
 
