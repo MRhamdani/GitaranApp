@@ -84,7 +84,7 @@ lib/
 
 | Splash Screen | Halaman Login |
 | :---: | :---: |
-| ![Splash Screen](screenshots/Login.jpeg) | ![Login](screenshots/Login.jpeg) |
+| ![Splash Screen](screenshots/SplashScreen.jpeg) | ![Login](screenshots/Login.jpeg) |
 
 | Halaman Register | Home Screen |
 | :---: | :---: |
